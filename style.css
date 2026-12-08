@@ -1,3 +1,9 @@
 body {
-	background-color: #aaf;	
+	background-color: #aaf;
+	font-family: "Comic Sans MS", "Segoe Print", Arial, sans-serif;	
+}
+
+img {
+	max-width: 50%;
+	height: auto;
 }
