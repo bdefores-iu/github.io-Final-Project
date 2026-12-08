@@ -7,3 +7,10 @@ img {
 	max-width: 50%;
 	height: auto;
 }
+
+iframe {
+	max-width: 50%;
+	height: 500;
+	aspect-ratio: 16/10;
+	min-width: 50%;
+}
