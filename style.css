@@ -9,10 +9,16 @@ img {
 }
 
 iframe {
-	max-width: 100%;
+	max-width: 98%;
 	height: 500;
 	aspect-ratio: 16/10;
-	min-width: 100%;
+	min-width: 98%;
+	border: 2px solid #2a2a2a;
+	border-radius: 4px;
+}
+
+p {
+	text-indent: 30px;
 }
 
 .my-work {
